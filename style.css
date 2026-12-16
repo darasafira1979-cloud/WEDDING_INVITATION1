@@ -1,0 +1,250 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fffaf7;
+    color: #66534d;
+}
+
+.navbar {
+    background: rgba(255, 250, 247, 0.95);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+    color: #ad777e;
+}
+
+.nav-link {
+    color: #66534d;
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+.nav-link:hover {
+    color: #bd858d;
+}
+
+.hero {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(45, 30, 30, 0.35),
+        rgba(45, 30, 30, 0.35)),
+        url("https://images.unsplash.com/photo-1519741497674-611481863552?w=1600")
+        center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 100px 20px;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(65px, 10vw, 110px);
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #e9c4c5;
+}
+
+.subtitle {
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.date {
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+.hero-text {
+    margin: 20px auto;
+    max-width: 450px;
+    line-height: 1.8;
+}
+
+.btn-wedding {
+    background: #b77f86;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.btn-wedding:hover {
+    background: #95636a;
+    color: white;
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.section-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 55px;
+    color: #ad777e;
+}
+
+.description {
+    max-width: 600px;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+
+.couple-img {
+    width: 230px;
+    height: 290px;
+    object-fit: cover;
+    border-radius: 120px 120px 10px 10px;
+    border: 6px solid white;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.script-name {
+    font-family: 'Great Vibes', cursive;
+    color: #b77f86;
+    font-size: 45px;
+    margin-top: 20px;
+}
+
+.and {
+    font-family: 'Great Vibes', cursive;
+    font-size: 65px;
+    color: #b77f86;
+}
+
+.quote-section {
+    padding: 90px 20px;
+    background: #f3e5e1;
+}
+
+.quote-section p {
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 2;
+}
+
+.story-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+    line-height: 2;
+}
+
+.countdown-section {
+    padding: 90px 20px;
+    background: #f3e5e1;
+}
+
+.count-box {
+    background: white;
+    padding: 20px 5px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+}
+
+.count-box h2 {
+    color: #ad777e;
+    font-size: 35px;
+}
+
+.count-box p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.event-card {
+    background: white;
+    padding: 35px 20px;
+    border-radius: 20px;
+    height: 100%;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    line-height: 2;
+}
+
+.event-card hr {
+    width: 60%;
+    margin: 20px auto;
+    color: #b77f86;
+}
+
+.gallery-img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.gallery-img:hover {
+    transform: scale(1.04);
+}
+
+.rsvp-section {
+    background: #f3e5e1;
+    padding: 90px 20px;
+}
+
+.footer {
+    background: #765c59;
+    color: white;
+    padding: 45px 20px;
+}
+
+.footer .script-name {
+    color: #f4d6d4;
+}
+
+.footer p {
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    .section-padding {
+        padding: 70px 20px;
+    }
+
+    .hero h1 {
+        font-size: 70px;
+    }
+
+    .and {
+        margin: 10px 0;
+    }
+
+    .couple-img {
+        margin-top: 20px;
+    }
+
+    .gallery-img {
+        height: 180px;
+    }
+
+    .count-box h2 {
+        font-size: 25px;
+    }
+
+    .story-card {
+        padding: 25px;
+    }
+}
